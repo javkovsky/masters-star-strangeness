@@ -1,0 +1,16 @@
+*.root
+data/
+
+*.pdf
+*.png
+*.svg
+*.eps
+img/
+
+.vscode/*
+
+__pycache__/*
+
+*.so
+*.d
+*.pcm
